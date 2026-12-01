@@ -1,0 +1,1 @@
+AI-Based WhatsApp and Message Spam Detection System is a machine learning project that identifies spam and genuine messages. It analyzes message content using AI and classifies messages as Spam or Not Spam. The system aims to help users recognize suspicious messages and promote safer digital communication.
